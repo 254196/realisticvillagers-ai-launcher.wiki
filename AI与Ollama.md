@@ -23,6 +23,13 @@ api:
 
 `key: ollama` 是本地兼容值，不是秘密。软件包不包含 Ollama 或模型权重。
 
+### 下载 RealisticVillagersAI 模型
+从 [GitHub Releases：RealisticVillagersAI Models 1.7.3](https://github.com/254196/realisticvillagers-ai-launcher/releases/tag/v1.7.3-ai-models) 下载对应语言的全部分卷：
+
+- `AI-Model-zhCN.7z.001` 至 `.004`：中文模型包。
+- `AI-Model-enUS.7z.001` 至 `.004`：英文模型包。
+同一语言的四个分卷必须放在同一目录，再使用 7-Zip 从 `.001` 开始解压。不要混用中英文分卷，也不要把分卷重命名。
+
 ## 响应格式与强制规则
 
 本附加组件向 OpenAI 兼容的 `chat/completions` 端点发送请求。响应必须具有以下结构：
