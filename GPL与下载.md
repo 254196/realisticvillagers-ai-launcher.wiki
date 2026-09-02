@@ -6,9 +6,11 @@
 
 ## 验证文件大小与 SHA-256
 
-文件字节SHA-256
-| `RealisticVillagers-AI-1.7.3-universal-1.21.7-26.2.jar` | 520673 0E1859EA3732F1C181225E34F129DF2D21E445F3007A2BC264510FF0FE397D72
-| `RealisticVillagers-3.3.6.8-purpur-1.21.7-26.2-zh_CN-original-survival-visibility-compat-v8-family-safe.jar` | 4458921 37A1E8F536DFFD61BE3DC641AE121D89D05A45B2B400E9183AD9ED736997CBB0
+| 文件 | 字节 | SHA-256 |
+| --- | --- | --- |
+| RealisticVillagers-AI-1.7.3-universal-1.21.7-26.2.jar | 520673 |
+| RealisticVillagers-3.3.6.8-purpur-1.21.7-26.2-zh_CN-original-survival-visibility-compat-v8-family-safe.jar | 4458921 |
+
 这些标识属于同一已验证发行批次。对应源码随发行包放在 `source/` 目录中。此文档源码不嵌入二进制文件；请从授权发行包获取，并在安装前核对校验清单。
 
 ## 按 GPL-3.0-only 再分发
