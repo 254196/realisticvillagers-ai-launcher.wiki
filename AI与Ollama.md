@@ -7,8 +7,8 @@
 ## 在服务器主机上运行 Ollama
 
 - 在服务器主机上安装 Ollama，或安装在受服务器防火墙保护的 AI 主机上。
-- 运行 `G:\AI模型\AI启动器\启动 RealisticVillagersAI.cmd`。它会检查本地运行库、仅绑定 `127.0.0.1:11434`、避免重复启动，并在下载缺失模型前询问。
-- 若不使用启动器，请自行运行 `ollama pull qwen3.5:9b`，并让 Ollama 保持运行。
+- 启动 Ollama 服务（通常为 `ollama serve`；Windows 安装为系统服务时无需重复启动）。服务应只绑定服务器本机或受防火墙保护的内网地址。
+- 运行 `ollama pull qwen3.5:9b` 下载模型，并让 Ollama 保持运行。
 - 在服务器中运行 `/rvai status` 检查插件连接。
 
 ```

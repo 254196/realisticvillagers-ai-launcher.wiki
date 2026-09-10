@@ -14,6 +14,12 @@
 - [开发者参考](开发者参考)
 - [GPL与下载](GPL与下载)
 
+## 支持与下载
+
+- [提交 Bug 或查看未解决问题](https://github.com/254196/realisticvillagers-ai-launcher/issues?q=is%3Aissue+state%3Aopen)
+- [下载 RealisticVillagersAI 模型包](https://github.com/254196/realisticvillagers-ai-launcher/releases/tag/v1.7.3-ai-models)
+- [添加 QQ 好友](https://qm.qq.com/q/pTcp3ds9xg)
+
 ## 各部分的职责
 
 ### 记忆范围
@@ -43,7 +49,7 @@
 
 该发行集在八次隔离运行中完成了冒烟测试：Java 21 下的 Paper 与 Purpur 1.21.7、Paper 与 Purpur 1.21.10、Leaves 1.21.8 build 138-9331167、Spigot 1.21.10 build 4570-6e369ba-5c73aaf；以及 Java 25 下的 Paper 与 Purpur 26.2。
 
-阅读玩家指南打开安装指南
+[阅读玩家指南](玩家指南) · [打开安装指南](服主安装)
 
 ## 占位符值定义
 

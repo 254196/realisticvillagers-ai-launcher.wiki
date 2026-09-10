@@ -8,8 +8,8 @@
 
 | 文件 | 字节 | SHA-256 |
 | --- | --- | --- |
-| RealisticVillagers-AI-1.7.3-universal-1.21.7-26.2.jar | 520673 |
-| RealisticVillagers-3.3.6.8-purpur-1.21.7-26.2-zh_CN-original-survival-visibility-compat-v8-family-safe.jar | 4458921 |
+| `RealisticVillagers-AI-1.7.3-universal-1.21.7-26.2.jar` | 4956804 | `C4C4A90EF4D5F8CC2041937286821D3198D1AC32B6CCC284D9F1FF6724BC6883` |
+| `RealisticVillagers-3.3.6.8-purpur-1.21.7-26.2-zh_CN-original-survival-visibility-compat-v9-home-selection.jar` | 4410866 | `25F99EC3D95CCBB35234A493DB7928C7001048AEA6A24D036ECC9AC982F56744` |
 
 这些标识属于同一已验证发行批次。对应源码随发行包放在 `source/` 目录中。此文档源码不嵌入二进制文件；请从授权发行包获取，并在安装前核对校验清单。
 
@@ -21,9 +21,9 @@
 
 ## 注明上游并标记为非官方修改
 
-RealisticVillagers 由 Matsubara 及其贡献者创建。原项目位于上游 GitHub 仓库。
+RealisticVillagers 由 Matsubara 及其贡献者创建。原项目位于[上游 GitHub 仓库](https://github.com/aematsubara/RealisticVillagers)。
 
-此发行版中的 v7 核心是**非官方 GPL 修改版**。上游作者与此发行版无关联，也不认可或支持它。RealisticVillagersAI 是独立附加组件。
+此发行版中的 RealisticVillagers 核心是**非官方 GPL 修改版**。上游作者与此发行版无关联，也不认可或支持它。RealisticVillagersAI 是独立附加组件。
 
 公开的上游父 POM 无法简单地用 Maven 逐字节复现最终修改对象。因此，对应源码包包含锁定基线说明和补丁工具。请阅读包根目录的 `README-源码包总说明.md` 和源码树中的 `source/RealisticVillagers/RELEASE-NOTES-GPL.md`。
 
